@@ -1,1 +1,0 @@
-# AM2CC-by-Dki
